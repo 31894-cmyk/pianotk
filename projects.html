@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ผลงาน | Portfolio นันทิชา ด่านสมพงษ์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-gradient-to-b from-cyan-50 via-white to-teal-50 text-slate-700 min-h-screen flex flex-col">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-teal-100">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-teal-600">Nanticha<span class="text-sky-400">.</span>Portfolio</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">เกี่ยวกับฉัน</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">กิจกรรม</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-teal-600 hover:bg-cyan-50" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden md:hidden px-4 pb-4 flex flex-col gap-1 text-sm">
+      <a href="index.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">เกี่ยวกับฉัน</a>
+      <a href="projects.html" class="px-4 py-2 rounded-xl bg-teal-100 text-teal-700 font-medium">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">กิจกรรม</a>
+      <a href="contact.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow max-w-6xl mx-auto px-4 py-12 w-full">
+    <h1 class="text-3xl font-semibold text-slate-800">ผลงานและโครงงาน</h1>
+    <p class="text-slate-500 mt-1">คลิก "ดูรายละเอียด" เพื่อดูภาพใหญ่และข้อมูลเพิ่มเติม</p>
+
+    <!-- ===== ปุ่มกรอง ===== -->
+    <div class="mt-6 flex flex-wrap gap-2" id="filters">
+      <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm bg-teal-400 text-white">ทั้งหมด</button>
+      <button data-filter="academic" class="filter-btn px-5 py-2 rounded-full text-sm bg-white text-slate-600 border border-teal-100">วิชาการ</button>
+      <button data-filter="creative" class="filter-btn px-5 py-2 rounded-full text-sm bg-white text-slate-600 border border-teal-100">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <!-- ===== Grid ===== -->
+    <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- การ์ด 1 -->
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-teal-50"
+        data-cat="academic" data-title="การศึกษาคำยืมภาษาญี่ปุ่นในภาษาไทย"
+        data-desc="โครงงานวิจัยเชิงภาษาศาสตร์เบื้องต้น รวบรวมและจัดหมวดหมู่คำยืมจากภาษาญี่ปุ่นที่ใช้ในชีวิตประจำวันของคนไทย พร้อมวิเคราะห์ที่มาและการเปลี่ยนแปลงความหมาย"
+        data-tools="การสำรวจแบบสอบถาม · การวิเคราะห์ข้อมูล · Google Sheets">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 1: images/project1.jpg -->
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="ปกผลงาน 1" class="w-full aspect-video object-cover" loading="lazy">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-teal-100 text-teal-700">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-slate-800">การศึกษาคำยืมภาษาญี่ปุ่นในภาษาไทย</h3>
+          <p class="text-sm text-slate-500 mt-1 line-clamp-2">โครงงานวิจัยเชิงภาษาศาสตร์เบื้องต้น</p>
+          <button class="detail-btn mt-4 text-sm text-teal-600 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 2 -->
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-teal-50"
+        data-cat="academic" data-title="สื่อการเรียนคันจิด้วยแฟลชการ์ด"
+        data-desc="ออกแบบแฟลชการ์ดคันจิพื้นฐานพร้อมเทคนิคช่วยจำด้วยภาพ แจกจ่ายให้เพื่อนที่เรียนภาษาญี่ปุ่นในโรงเรียน และเก็บผลตอบรับเพื่อปรับปรุง"
+        data-tools="Canva · การออกแบบสื่อการเรียนรู้ · การทดลองใช้จริงกับกลุ่มตัวอย่าง">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 2: images/project2.jpg -->
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="ปกผลงาน 2" class="w-full aspect-video object-cover" loading="lazy">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-teal-100 text-teal-700">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-slate-800">สื่อการเรียนคันจิด้วยแฟลชการ์ด</h3>
+          <p class="text-sm text-slate-500 mt-1">สื่อช่วยจำคันจิสำหรับผู้เริ่มต้น</p>
+          <button class="detail-btn mt-4 text-sm text-teal-600 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 3 -->
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-teal-50"
+        data-cat="academic" data-title="บทความวัฒนธรรมญี่ปุ่นร่วมสมัย"
+        data-desc="บทความเชิงวิเคราะห์เปรียบเทียบประเพณีดั้งเดิมของญี่ปุ่นกับวัฒนธรรมป๊อปในปัจจุบัน ศึกษาจากหนังสือ บทความวิชาการ และสื่อภาษาญี่ปุ่น"
+        data-tools="การอ่านเชิงวิเคราะห์ · การเขียนบทความ · การอ้างอิงแหล่งข้อมูล">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 3: images/project3.jpg -->
+        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80" alt="ปกผลงาน 3" class="w-full aspect-video object-cover" loading="lazy">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-teal-100 text-teal-700">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-slate-800">บทความวัฒนธรรมญี่ปุ่นร่วมสมัย</h3>
+          <p class="text-sm text-slate-500 mt-1">ประเพณีดั้งเดิม vs วัฒนธรรมป๊อป</p>
+          <button class="detail-btn mt-4 text-sm text-teal-600 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 4 -->
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-teal-50"
+        data-cat="creative" data-title="นิทรรศการเทศกาลญี่ปุ่นของโรงเรียน"
+        data-desc="เป็นหัวหน้าทีมวางแผนและจัดบูธวัฒนธรรมญี่ปุ่นในงานของโรงเรียน ประกอบด้วยฐานกิจกรรมเขียนคันจิ การแต่งกายยูกาตะ และเกมทายคำศัพท์ มีผู้เข้าร่วมกว่า 300 คน (ข้อมูลตัวอย่าง)"
+        data-tools="ภาวะผู้นำ · การบริหารทีม · การออกแบบกิจกรรม">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 4: images/project4.jpg -->
+        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=800&q=80" alt="ปกผลงาน 4" class="w-full aspect-video object-cover" loading="lazy">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-sky-100 text-sky-600">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-medium text-slate-800">นิทรรศการเทศกาลญี่ปุ่นของโรงเรียน</h3>
+          <p class="text-sm text-slate-500 mt-1">หัวหน้าทีมจัดบูธวัฒนธรรม</p>
+          <button class="detail-btn mt-4 text-sm text-teal-600 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 5 -->
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-teal-50"
+        data-cat="creative" data-title="คลิปวิดีโอแนะนำเมืองโตเกียว"
+        data-desc="ผลิตวิดีโอสั้นแนะนำสถานที่ท่องเที่ยวและวัฒนธรรมในโตเกียว พร้อมคำบรรยายภาษาไทยและซับภาษาญี่ปุ่น เผยแพร่ในช่องทางของชมรมภาษา"
+        data-tools="ตัดต่อวิดีโอ · เขียนสคริปต์ · แปลคำบรรยาย">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 5: images/project5.jpg -->
+        <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&w=800&q=80" alt="ปกผลงาน 5" class="w-full aspect-video object-cover" loading="lazy">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-sky-100 text-sky-600">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-medium text-slate-800">คลิปวิดีโอแนะนำเมืองโตเกียว</h3>
+          <p class="text-sm text-slate-500 mt-1">วิดีโอสองภาษา ไทย–ญี่ปุ่น</p>
+          <button class="detail-btn mt-4 text-sm text-teal-600 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 6 -->
+      <article class="project-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-teal-50"
+        data-cat="academic" data-title="แปลนิทานญี่ปุ่นสั้นเป็นภาษาไทย"
+        data-desc="แปลนิทานญี่ปุ่นสั้น 5 เรื่อง พร้อมบันทึกปัญหาการแปล เช่น สำนวน คำเลียนเสียง และระดับความสุภาพ เพื่อฝึกทักษะการแปลเชิงวรรณกรรม"
+        data-tools="การแปล · พจนานุกรมญี่ปุ่น–ไทย · การตรวจทานต้นฉบับ">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 6: images/project6.jpg -->
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="ปกผลงาน 6" class="w-full aspect-video object-cover" loading="lazy">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-teal-100 text-teal-700">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-slate-800">แปลนิทานญี่ปุ่นสั้นเป็นภาษาไทย</h3>
+          <p class="text-sm text-slate-500 mt-1">ฝึกการแปลเชิงวรรณกรรม</p>
+          <button class="detail-btn mt-4 text-sm text-teal-600 hover:underline">ดูรายละเอียด →</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ================= MODAL ================= -->
+  <div id="modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-xl relative">
+      <button id="modalClose" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-slate-600 hover:bg-cyan-50 shadow" aria-label="ปิด">✕</button>
+      <!-- รูปใหญ่ใน Modal ดึงจากรูปของการ์ดโดยอัตโนมัติ (ไม่ต้องแก้ตรงนี้) -->
+      <img id="modalImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-3xl">
+      <div class="p-6">
+        <span id="modalCat" class="text-xs px-3 py-1 rounded-full bg-teal-100 text-teal-700"></span>
+        <h3 id="modalTitle" class="mt-3 text-2xl font-semibold text-slate-800"></h3>
+        <p id="modalDesc" class="mt-3 text-slate-600 leading-relaxed"></p>
+        <p class="mt-4 text-sm text-teal-600 font-medium">ทักษะ / เครื่องมือที่ใช้</p>
+        <p id="modalTools" class="text-sm text-slate-500"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="mt-16 bg-white/70 border-t border-teal-100">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-500">
+      <p class="font-medium text-teal-600">นันทิชา ด่านสมพงษ์ · Student Portfolio</p>
+      <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา | TCAS รอบ Portfolio</p>
+      <p class="mt-1">© 2026 Nanticha Dansompong</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+    const fallback = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#d5f5f0"/><text x="50%" y="50%" fill="#5eb8ad" font-size="28" text-anchor="middle">Image</text></svg>');
+    document.querySelectorAll('img').forEach(i => i.addEventListener('error', () => { i.onerror = null; i.src = fallback; }));
+
+    // ----- กรองผลงาน -----
+    const cards = document.querySelectorAll('.project-card');
+    const btns = document.querySelectorAll('.filter-btn');
+    btns.forEach(btn => btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      btns.forEach(b => { b.className = 'filter-btn px-5 py-2 rounded-full text-sm bg-white text-slate-600 border border-teal-100'; });
+      btn.className = 'filter-btn px-5 py-2 rounded-full text-sm bg-teal-400 text-white';
+      cards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f));
+    }));
+
+    // ----- Modal -----
+    const modal = document.getElementById('modal');
+    const catName = { academic: 'วิชาการ', creative: 'กิจกรรม/สร้างสรรค์' };
+    cards.forEach(card => card.querySelector('.detail-btn').addEventListener('click', () => {
+      const img = card.querySelector('img');
+      document.getElementById('modalImg').src = img.src.includes('w=800') ? img.src.replace('w=800', 'w=1400') : img.src;
+      document.getElementById('modalImg').alt = card.dataset.title;
+      document.getElementById('modalCat').textContent = catName[card.dataset.cat];
+      document.getElementById('modalTitle').textContent = card.dataset.title;
+      document.getElementById('modalDesc').textContent = card.dataset.desc;
+      document.getElementById('modalTools').textContent = card.dataset.tools;
+      modal.classList.remove('hidden');
+    }));
+    const closeModal = () => modal.classList.add('hidden');
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>

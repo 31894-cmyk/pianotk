@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมและเกียรติบัตร | Portfolio นันทิชา ด่านสมพงษ์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-gradient-to-b from-cyan-50 via-white to-teal-50 text-slate-700 min-h-screen flex flex-col">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-teal-100">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-teal-600">Nanticha<span class="text-sky-400">.</span>Portfolio</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">เกี่ยวกับฉัน</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">กิจกรรม</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-cyan-50 hover:text-teal-600">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-teal-600 hover:bg-cyan-50" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden md:hidden px-4 pb-4 flex flex-col gap-1 text-sm">
+      <a href="index.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">เกี่ยวกับฉัน</a>
+      <a href="projects.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-xl bg-teal-100 text-teal-700 font-medium">กิจกรรม</a>
+      <a href="contact.html" class="px-4 py-2 rounded-xl text-slate-600 hover:bg-cyan-50">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow max-w-6xl mx-auto px-4 py-12 w-full">
+    <h1 class="text-3xl font-semibold text-slate-800">กิจกรรมและเกียรติบัตร</h1>
+    <p class="text-slate-500 mt-1">คลิกที่รูปเพื่อขยายดูภาพใหญ่</p>
+
+    <!-- ===== แกลเลอรีกิจกรรม ===== -->
+    <section class="mt-8">
+      <h2 class="text-xl font-semibold text-teal-600 mb-4">แกลเลอรีกิจกรรม</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <figure class="overflow-hidden rounded-2xl shadow-sm">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1 (ค่ายวิชาการ): images/activity1.jpg -->
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" data-lightbox data-caption="ค่ายวิชาการภาษาและวัฒนธรรม" class="w-full aspect-square object-cover cursor-zoom-in hover:scale-105 transition duration-300" loading="lazy">
+        </figure>
+        <figure class="overflow-hidden rounded-2xl shadow-sm">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2 (จิตอาสา): images/activity2.jpg -->
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="จิตอาสา" data-lightbox data-caption="กิจกรรมจิตอาสาพัฒนาชุมชน" class="w-full aspect-square object-cover cursor-zoom-in hover:scale-105 transition duration-300" loading="lazy">
+        </figure>
+        <figure class="overflow-hidden rounded-2xl shadow-sm">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3 (ชมรม): images/activity3.jpg -->
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมชมรม" data-lightbox data-caption="กิจกรรมชมรมภาษาญี่ปุ่น" class="w-full aspect-square object-cover cursor-zoom-in hover:scale-105 transition duration-300" loading="lazy">
+        </figure>
+        <figure class="overflow-hidden rounded-2xl shadow-sm">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4 (เวิร์กชอป): images/activity4.jpg -->
+          <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=80" alt="เวิร์กชอป" data-lightbox data-caption="เวิร์กชอปการเขียนและการแปล" class="w-full aspect-square object-cover cursor-zoom-in hover:scale-105 transition duration-300" loading="lazy">
+        </figure>
+        <figure class="overflow-hidden rounded-2xl shadow-sm">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5 (พิธีมอบรางวัล): images/activity5.jpg -->
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="พิธีมอบรางวัล" data-lightbox data-caption="พิธีรับมอบรางวัล" class="w-full aspect-square object-cover cursor-zoom-in hover:scale-105 transition duration-300" loading="lazy">
+        </figure>
+        <figure class="overflow-hidden rounded-2xl shadow-sm">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6 (ค่ายภาษา): images/activity6.jpg -->
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="ค่ายภาษา" data-lightbox data-caption="ค่ายภาษาญี่ปุ่นแลกเปลี่ยนวัฒนธรรม" class="w-full aspect-square object-cover cursor-zoom-in hover:scale-105 transition duration-300" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== เกียรติบัตร ===== -->
+    <section class="mt-14">
+      <h2 class="text-xl font-semibold text-teal-600 mb-4">เกียรติบัตร</h2>
+      <!-- ชื่อเกียรติบัตรด้านล่างเป็นตัวอย่าง แก้ไขให้ตรงกับของจริง -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="bg-white rounded-2xl p-3 border border-teal-50 shadow-sm">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/cert1.jpg -->
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 1" data-lightbox data-caption="เกียรติบัตร: การแข่งขันเขียนเรียงความภาษาญี่ปุ่น" class="w-full aspect-video object-cover rounded-xl cursor-zoom-in" loading="lazy">
+          <figcaption class="mt-3 text-sm text-center text-slate-600">แข่งขันเขียนเรียงความภาษาญี่ปุ่น</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-3 border border-teal-50 shadow-sm">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/cert2.jpg -->
+          <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 2" data-lightbox data-caption="เกียรติบัตร: ผ่านการทดสอบวัดระดับภาษาญี่ปุ่น" class="w-full aspect-video object-cover rounded-xl cursor-zoom-in" loading="lazy">
+          <figcaption class="mt-3 text-sm text-center text-slate-600">ผ่านการทดสอบวัดระดับภาษาญี่ปุ่น</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-3 border border-teal-50 shadow-sm">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/cert3.jpg -->
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 3" data-lightbox data-caption="เกียรติบัตร: เข้าร่วมค่ายวิชาการภาษาและวัฒนธรรม" class="w-full aspect-video object-cover rounded-xl cursor-zoom-in" loading="lazy">
+          <figcaption class="mt-3 text-sm text-center text-slate-600">เข้าร่วมค่ายวิชาการภาษาและวัฒนธรรม</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-3 border border-teal-50 shadow-sm">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/cert4.jpg -->
+          <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 4" data-lightbox data-caption="เกียรติบัตร: ชั่วโมงจิตอาสา" class="w-full aspect-video object-cover rounded-xl cursor-zoom-in" loading="lazy">
+          <figcaption class="mt-3 text-sm text-center text-slate-600">กิจกรรมจิตอาสาพัฒนาชุมชน</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-3 border border-teal-50 shadow-sm">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 5: images/cert5.jpg -->
+          <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 5" data-lightbox data-caption="เกียรติบัตร: ประธานชมรมภาษาญี่ปุ่น" class="w-full aspect-video object-cover rounded-xl cursor-zoom-in" loading="lazy">
+          <figcaption class="mt-3 text-sm text-center text-slate-600">ประธานชมรมภาษาญี่ปุ่น</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-3 border border-teal-50 shadow-sm">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 6: images/cert6.jpg -->
+          <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 6" data-lightbox data-caption="เกียรติบัตร: รางวัลผลการเรียนดีเด่น" class="w-full aspect-video object-cover rounded-xl cursor-zoom-in" loading="lazy">
+          <figcaption class="mt-3 text-sm text-center text-slate-600">รางวัลผลการเรียนดีเด่น</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-slate-900/85 flex items-center justify-center p-4">
+    <button id="lbClose" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 text-slate-700 text-lg" aria-label="ปิด">✕</button>
+    <button id="lbPrev" class="absolute left-3 md:left-8 w-10 h-10 rounded-full bg-white/90 text-slate-700 text-xl" aria-label="ก่อนหน้า">‹</button>
+    <button id="lbNext" class="absolute right-3 md:right-8 w-10 h-10 rounded-full bg-white/90 text-slate-700 text-xl" aria-label="ถัดไป">›</button>
+    <figure class="max-w-4xl w-full">
+      <img id="lbImg" src="" alt="" class="w-full max-h-[80vh] object-contain rounded-xl">
+      <figcaption id="lbCap" class="mt-3 text-center text-white text-sm"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="mt-16 bg-white/70 border-t border-teal-100">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-500">
+      <p class="font-medium text-teal-600">นันทิชา ด่านสมพงษ์ · Student Portfolio</p>
+      <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา | TCAS รอบ Portfolio</p>
+      <p class="mt-1">© 2026 Nanticha Dansompong</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+    const fallback = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#d5f5f0"/><text x="50%" y="50%" fill="#5eb8ad" font-size="28" text-anchor="middle">Image</text></svg>');
+    document.querySelectorAll('img').forEach(i => i.addEventListener('error', () => { i.onerror = null; i.src = fallback; }));
+
+    // ----- Lightbox -----
+    const items = [...document.querySelectorAll('[data-lightbox]')];
+    const lb = document.getElementById('lightbox');
+    let idx = 0;
+    function show(i) {
+      idx = (i + items.length) % items.length;
+      const el = items[idx];
+      document.getElementById('lbImg').src = el.src.includes('w=800') ? el.src.replace('w=800', 'w=1600') : el.src;
+      document.getElementById('lbImg').alt = el.alt;
+      document.getElementById('lbCap').textContent = el.dataset.caption || el.alt;
+      lb.classList.remove('hidden');
+    }
+    items.forEach((el, i) => el.addEventListener('click', () => show(i)));
+    const close = () => lb.classList.add('hidden');
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', () => show(idx - 1));
+    document.getElementById('lbNext').addEventListener('click', () => show(idx + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    document.addEventListener('keydown', e => {
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(idx - 1);
+      if (e.key === 'ArrowRight') show(idx + 1);
+    });
+  </script>
+</body>
+</html>
